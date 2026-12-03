@@ -30,6 +30,7 @@
 
 ```powershell
 python ./scripts/check_v2.py ./你的PRD.md
+python ./scripts/check_v2.py --handoff ./你的PRD.md
 ```
 
 ## 文件索引
